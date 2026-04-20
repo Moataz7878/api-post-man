@@ -1,0 +1,2824 @@
+{
+	"info": {
+		"_postman_id": "4328f1f1-e313-45b8-8695-a47b33889102",
+		"name": "QuizHUB Copy 2",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "24738976"
+	},
+	"item": [
+		{
+			"name": "User",
+			"item": [
+				{
+					"name": "sign UP",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\":\"Fahmy\",\r\n    \"school\":\"Winners Language\",\r\n    \"governorate\":\"Cairo\",\r\n    \"Area\":\"savsv\",\r\n    \"password\":\"12345678\",\r\n    \"confirm_Password\":\"12345678\",\r\n    \"email\":\"Fahmy2000@gmail.com\",\r\n    \"role\":\"Teacher\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://195.35.37.66/Node.js/api/v6/use/signUP",
+							"protocol": "https",
+							"host": [
+								"195",
+								"35",
+								"37",
+								"66"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"signUP"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Login",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"password\":\"12345678\",\r\n    \"email\":\"Ahamd@gmail.com\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://195.35.37.66/Node.js/api/v6/use/login",
+							"protocol": "https",
+							"host": [
+								"195",
+								"35",
+								"37",
+								"66"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "logOut",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"id\":\"648482def02e64e99d54ced9\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://tack-xi.vercel.app/Node.js/api/v6/use/logOut",
+							"protocol": "https",
+							"host": [
+								"tack-xi",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"logOut"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "follow Teacher",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idUser\":\"649049d9edf2a2883ffb831b\",\r\n    \"idTeacher\":\"6490c4cc2f0f161e1ea8b481\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://tack-xi.vercel.app/Node.js/api/v6/use/followTeacher",
+							"protocol": "https",
+							"host": [
+								"tack-xi",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"followTeacher"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all School",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"governorate\":\"Cairo\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://tack-xi.vercel.app/Node.js/api/v6/use/getallschool",
+							"protocol": "https",
+							"host": [
+								"tack-xi",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"getallschool"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all  Governorates",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "https://tack-xi.vercel.app/Node.js/api/v6/use/getallGovernorates",
+							"protocol": "https",
+							"host": [
+								"tack-xi",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"getallGovernorates"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all grades",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://tack-xi.vercel.app/Node.js/api/v6/use/getallgrades",
+							"protocol": "https",
+							"host": [
+								"tack-xi",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"getallgrades"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all home Page",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idUser\":\"6496daf7e595c8ef0439a84e\",\r\n    \"subject\":\"Arabic\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://tack-xi.vercel.app/Node.js/api/v6/use/getallhomePage",
+							"protocol": "https",
+							"host": [
+								"tack-xi",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"getallhomePage"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "the degree Exam",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idUser\":\"649049d9edf2a2883ffb831b\",\r\n    \"degree\":90,\r\n    \"idexam\":\"64c6670dfb93785d1eef5559\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://tack-xi.vercel.app/Node.js/api/v6/use/thedegreeExam",
+							"protocol": "https",
+							"host": [
+								"tack-xi",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"thedegreeExam"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all subjects",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://tack-xi.vercel.app/Node.js/api/v6/use/subjects",
+							"protocol": "https",
+							"host": [
+								"tack-xi",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"subjects"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "add the Invitation",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"iduser\":\"649049d9edf2a2883ffb831b\",\r\n    \"idExam\":\"6494456132828fe3472b1b69\",\r\n    \"IdToUser\":\"649049d9edf2a2883ffb831b\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://tack-xi.vercel.app/Node.js/api/v6/use/theInvitation",
+							"protocol": "https",
+							"host": [
+								"tack-xi",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"theInvitation"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all Invitations",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idUser\":\"649049d9edf2a2883ffb831b\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://tack-xi.vercel.app/Node.js/api/v6/use/getallInvitations",
+							"protocol": "https",
+							"host": [
+								"tack-xi",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"getallInvitations"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get Subject",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idUser\":\"649049d9edf2a2883ffb831b\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://tack-xi.vercel.app/Node.js/api/v6/use/getSubject",
+							"protocol": "https",
+							"host": [
+								"tack-xi",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"getSubject"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "the  School",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"nameSchool\":\"adaDADA\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://tack-xi.vercel.app/Node.js/api/v6/use/theSchool",
+							"protocol": "https",
+							"host": [
+								"tack-xi",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"theSchool"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "schools To Student",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://tack-xi.vercel.app/Node.js/api/v6/use/schoolsToStudent",
+							"protocol": "https",
+							"host": [
+								"tack-xi",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"schoolsToStudent"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get all User",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idUser\":\"6498163b09d8b8d88ee19c13\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://tack-xi.vercel.app/Node.js/api/v6/use/getallUser",
+							"protocol": "https",
+							"host": [
+								"tack-xi",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"getallUser"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "the degree Users",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idexam\":\"64944b5d32828fe3472b1b9a\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://tack-xi.vercel.app/Node.js/api/v6/use/thedegreeUsers",
+							"protocol": "https",
+							"host": [
+								"tack-xi",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"thedegreeUsers"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "profile User",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"isUser\":\"649049d9edf2a2883ffb831b\",\r\n     \"idParent\":\"64997c20ca48c32d4e9a1154\"\r\n\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://tack-xi.vercel.app/Node.js/api/v6/use/profileUser",
+							"protocol": "https",
+							"host": [
+								"tack-xi",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"profileUser"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all Teacher Of The Grades",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idUesr\":\"649049d9edf2a2883ffb831b\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://tack-xi.vercel.app/Node.js/api/v6/use/getallTeacherOfTheGrades",
+							"protocol": "https",
+							"host": [
+								"tack-xi",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"getallTeacherOfTheGrades"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Users follow Of Teacher",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idUesr\":\"649049d9edf2a2883ffb831b\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://tack-xi.vercel.app/Node.js/api/v6/use/UsersOfTeacher",
+							"protocol": "https",
+							"host": [
+								"tack-xi",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"UsersOfTeacher"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "add Subject",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"nameSubject\":\"two\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://tack-xi.vercel.app/Node.js/api/v6/use/addsubjects",
+							"protocol": "https",
+							"host": [
+								"tack-xi",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"addsubjects"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "addSchool",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"nameSchool\":\"new\",\r\n    \"namegovernorate\":\"Cairo\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://tack-xi.vercel.app/Node.js/api/v6/use/addSchool",
+							"protocol": "https",
+							"host": [
+								"tack-xi",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"addSchool"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "add grade",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"namegrade\":\"twokolia\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://tack-xi.vercel.app/Node.js/api/v6/use/addgrade",
+							"protocol": "https",
+							"host": [
+								"tack-xi",
+								"vercel",
+								"app"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"use",
+								"addgrade"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Teacher",
+			"item": [
+				{
+					"name": "add  grades",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"grades\":\"The second grade of primary school\",\r\n    \"createdby\":\"64ddcb0c9a3b9e4ce3aedf3f\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/addgrades",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"addgrades"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "add exam",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"exam_Name\":\"new good\",\r\n    \"kindOf_questions\":\"true_false\",\r\n    \"createdby\":\"6494287af08928226277288c\",\r\n    \"time\":60,\r\n    \"Idgrades\":\"64944b3c32828fe3472b1b97\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/addexam",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"addexam"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "add Question",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "img",
+									"type": "file",
+									"src": []
+								},
+								{
+									"key": "createdby",
+									"value": "6490c4cc2f0f161e1ea8b481",
+									"type": "text"
+								},
+								{
+									"key": "Idexam",
+									"value": "64c1982053307eaba5700368",
+									"type": "text"
+								},
+								{
+									"key": "test_node",
+									"value": "asddadfffff",
+									"type": "text"
+								},
+								{
+									"key": "question",
+									"value": "adadxxxxxx",
+									"type": "text"
+								},
+								{
+									"key": "correct_Answer",
+									"value": "Xzxzxzx",
+									"type": "text"
+								},
+								{
+									"key": "choose3",
+									"value": "ffff",
+									"type": "text"
+								},
+								{
+									"key": "choose2",
+									"value": "fff",
+									"type": "text"
+								},
+								{
+									"key": "choose4",
+									"value": "fff",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/addQuestion",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"addQuestion"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all Teacher Page",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idTeacher\":\"6490c4cc2f0f161e1ea8b481\",\r\n    \"idUser\":\"6496daf7e595c8ef0439a84e\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/getallTeacherPage",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"getallTeacherPage"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all exam",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"Idexam\":\"6495dd11ea83804a3c2f6136\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/getallexam",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"getallexam"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all exams of grades",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idTeacher\":\"6490c4cc2f0f161e1ea8b481\",\r\n    \"idgrades\":\"649081600d7747a47ffbf389\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/getallexamsofgrades",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"getallexamsofgrades"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all Receivables Page",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idTeacher\":\"651d95535495573d2617dda3\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/getallReceivablesPage",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"getallReceivablesPage"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete Exam",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idexam\":\"6492c61b151dacc1ff7477d3\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/deleteExam",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"deleteExam"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete question",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"Question\":\"6490927059c3bed21cbbd61d\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/deleteQuestion",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"deleteQuestion"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update exam",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"IdExam\":\"6490921059c3bed21cbbd618\",\r\n    \"time\":30,\r\n    \"exam_Name\":\"top\",\r\n    \"kindOf_questions\":\"true_false\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/updateExam",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"updateExam"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update question",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "IdQuestion",
+									"value": "64bda82ac17c669b53a7c432",
+									"type": "text"
+								},
+								{
+									"key": "question",
+									"value": "ret",
+									"type": "text"
+								},
+								{
+									"key": "correct_Answer",
+									"value": "eey",
+									"type": "text"
+								},
+								{
+									"key": "img",
+									"type": "file",
+									"src": "/C:/Users/fahmy/Pictures/Camera Roll/Screenshot 2023-06-21 141845.png"
+								},
+								{
+									"key": "test_node",
+									"value": "wwww",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/updateQuestion",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"updateQuestion"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all teacher of grades",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idTeacher\":\"64904b5df8b754642e478fb8\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/getallTeacherofgrades",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"getallTeacherofgrades"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all Teacher of Student",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idTeacher\":\"6490c4cc2f0f161e1ea8b481\",\r\n    \"idUser\":\"649049d9edf2a2883ffb831b\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/getallTeacherofStudent",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"getallTeacherofStudent"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "add Folowers",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idTeacher\":\"64904b5df8b754642e478fb8\",\r\n    \"addFolowers\":1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/addFolower",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"addFolower"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all Teacher Add Folowers",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/getallTeacherAddFolowers",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"getallTeacherAddFolowers"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "add confirm",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idTeacher\":\"6490c4cc2f0f161e1ea8b481\",\r\n    \"text\":\"decline\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/addconfirm",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"addconfirm"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all confirm Teacher",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/getallconfirmTeacher",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"getallconfirmTeacher"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "add confirm Teacher",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idTeacher\":\"64ddcb1e9a3b9e4ce3aedf42\",\r\n    \"message\":\"confirm\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/addconfirmTeacher",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"addconfirmTeacher"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Post",
+			"item": [
+				{
+					"name": "addpost",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"title\":\"Holl fffff \",\r\n    \"createdBy\":\"6494dc4f1b4a5a0ba40816e6\",\r\n    \"nameSubject\":\"root\"\r\n\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/post/addPost",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"post",
+								"addPost"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deletePost",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"createdBy\":\"649049d9edf2a2883ffb831b\",\r\n    \"id\":\"649585d419f263f2a3e26dca\"\r\n\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/post/deletePost",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"post",
+								"deletePost"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all posts",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"id\":\"6498a7dec578fb2cdec32675\",\r\n    \"nameSubject\":\"root\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://195.35.37.66/Node.js/api/v6/post/getallpost",
+							"protocol": "https",
+							"host": [
+								"195",
+								"35",
+								"37",
+								"66"
+							],
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"post",
+								"getallpost"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "commint",
+			"item": [
+				{
+					"name": "add commint",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"commBody\":\"wwww  top\",\r\n    \"postId\":\"64996cb2efad4b06c77ac1f8\",\r\n    \"createdby\":\"649049d9edf2a2883ffb831b\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/commint/addcommint",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"commint",
+								"addcommint"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "add like comment",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idUser\":\"649049d9edf2a2883ffb831b\",\r\n    \"idComment\":\"64983f4cae9cfef6bc7039d5\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/commint/addLikeComment",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"commint",
+								"addLikeComment"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all Comment",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"postId\":\"64983762d60dcb2088756600\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/commint/getallComment",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"commint",
+								"getallComment"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete comment",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"createdBy\":\"649049d9edf2a2883ffb831b\",\r\n    \"idcomment\":\"64983fb1f05d109923316401\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/commint/deletecomment",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"commint",
+								"deletecomment"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Guardian",
+			"item": [
+				{
+					"name": "get all User To Guardian",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idGuardian\":\"64997c20ca48c32d4e9a1154\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/guard/getallUserToGuardian",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"guard",
+								"getallUserToGuardian"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "followStudent",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idStudent\":\"6498a7dec578fb2cdec32675\",\r\n    \"idGuardian\":\"64997c20ca48c32d4e9a1154\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/guard/followStudent",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"guard",
+								"followStudent"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "parent Of Users",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idGuardian\":\"64997c20ca48c32d4e9a1154\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/guard/parentOfUsers",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"guard",
+								"parentOfUsers"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "cash",
+			"item": [
+				{
+					"name": "cash_Withdrawal",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idTeacher\":\"6490c4cc2f0f161e1ea8b481\",\r\n    \"amount\":2,\r\n    \"phone\":123990\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/cash_Withdrawal",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"cash_Withdrawal"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all Order",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/getallOrder",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"getallOrder"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "confirm Order",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idOrder\":\"64bdb05ad65fc8264e5aa198\",\r\n    \"title\":\"goood\",\r\n    \"img\":\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxfLGlAsaXArzZi_HTqgmnubclWXktIAavdg&usqp=CAU\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/confirmOrder",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"confirmOrder"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Teacher Orders",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idTeacher\":\"6490c4cc2f0f161e1ea8b481\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/TeacherOrders",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"TeacherOrders"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Teacher Orders Message",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idTeacher\":\"6490c4cc2f0f161e1ea8b481\",\r\n    \"idOrder\":\"64bdb05ad65fc8264e5aa198\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/TeacherOrdersMessage",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"TeacherOrdersMessage"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Admin",
+			"item": [
+				{
+					"name": "addAdvice",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"body\":\"Headers\",\r\n    \"title\":\"params\",\r\n    \"to\":\"Parent\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/addAdvice",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"addAdvice"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all Advices",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"id\":\"64997c20ca48c32d4e9a1154\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/getallAdvices",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"getallAdvices"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "New video",
+			"item": [
+				{
+					"name": "Add video",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title",
+									"value": "tops",
+									"type": "text"
+								},
+								{
+									"key": "time",
+									"value": "290",
+									"type": "text"
+								},
+								{
+									"key": "TeacherId",
+									"value": "6494287af08928226277288c",
+									"type": "text"
+								},
+								{
+									"key": "img",
+									"type": "file",
+									"src": "AnyDesk/WhatsApp Video 2022-10-22 at 18.43.13.mp4"
+								},
+								{
+									"key": "grades",
+									"value": "The Fifth grade of primary school",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/createvideo",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"createvideo"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete video",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idVideo\":\"650851e5813ca2372371011b\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/deleteVideo",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"deleteVideo"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update video",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idVideo\":\"650856441cc246d0b5748c39\",\r\n    \"grades\":\"The Fourth grade of primary school\",\r\n    \"time\":\"10\",\r\n    \"title\":\"top top\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/updateVideo",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"updateVideo"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getall video teacher",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idVideo\":\"6508b69575be0d1a9ee90944\" ,\r\n    \"userId\":\"6494287af08928226277288c\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/getallVideoTeacher",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"getallVideoTeacher"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "grades video",
+			"item": [
+				{
+					"name": "create Grade Video",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"gradeName\":\"The Fourth grade of primary school\",\r\n    \"createdby\":\"6494287af08928226277288c\",\r\n    \"price\":\"100\",\r\n    \"title\":\"top the top\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/createGradeVideo",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"createGradeVideo"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete Grade Video",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idGredesVideo\":\"6508b0c6ddb552cd3389f28e\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/deleteGradeVideo",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"deleteGradeVideo"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update Grade Video",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idGredesVideo\":\"6508b3bc16d6af9d7fd75e58\",\r\n    \"price\":\"9000\",\r\n    \"title\":\"tiktok\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/updateGradeVideo",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"updateGradeVideo"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all Grade Video",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idGredesVideo\":\"6508b3bc16d6af9d7fd75e58\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/getallGradeVideo",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"getallGradeVideo"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all treacher Grades Video",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idTeacher\":\"6494287af08928226277288c\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/getalltreacherGradesVideo",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"getalltreacherGradesVideo"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "New exam video",
+			"item": [
+				{
+					"name": "create exam video",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"exam_Name\":\"top tio\",\r\n    \"kindOf_questions\":\"true_false\",\r\n    \"TeacherId\":\"6494287af08928226277288c\",\r\n    \"time\":620,\r\n    \"VideoId\":\"6508b6be75be0d1a9ee9094a\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/addexamVideo",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"addexamVideo"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete exam video",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idexamVideo\":\"65097e08378dcb452767f3db\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/deleteExamVideo",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"deleteExamVideo"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update exam video",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"IdExamVideo\":\"65097e36378dcb452767f3e0\",\r\n    \"time\":320,\r\n    \"exam_Name\":\"route\",\r\n    \"kindOf_questions\":\"true_false\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/updateExamVideo",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"updateExamVideo"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all question exam video",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idExamVideo\":\"65097e36378dcb452767f3e0\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/getallexamQuestionVideo",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"getallexamQuestionVideo"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "new question exam video",
+			"item": [
+				{
+					"name": "create question exam video",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "test_node",
+									"value": "yop yop",
+									"type": "text"
+								},
+								{
+									"key": "TeacherId",
+									"value": "6494287af08928226277288c",
+									"type": "text"
+								},
+								{
+									"key": "question",
+									"value": "is he a doctor",
+									"type": "text"
+								},
+								{
+									"key": "correct_Answer",
+									"value": "yes",
+									"type": "text"
+								},
+								{
+									"key": "choose2",
+									"value": "top",
+									"type": "text"
+								},
+								{
+									"key": "choose3",
+									"value": "no",
+									"type": "text"
+								},
+								{
+									"key": "choose4",
+									"value": "root",
+									"type": "text"
+								},
+								{
+									"key": "examVideoId",
+									"value": "65097e36378dcb452767f3e0",
+									"type": "text"
+								},
+								{
+									"key": "img",
+									"type": "file",
+									"src": "Screenshot 2023-07-31 131642.png"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/addQuestionVideo",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"addQuestionVideo"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete question video",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idQuestionVideo\":\"65120d0bae4f6dbeeb8c535c\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/deleteQuestionVideo",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"deleteQuestionVideo"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update question exam video",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "question",
+									"value": "are you enganir",
+									"type": "text"
+								},
+								{
+									"key": "test_node",
+									"value": "toopp",
+									"type": "text"
+								},
+								{
+									"key": "correct_Answer",
+									"value": "yes",
+									"type": "text"
+								},
+								{
+									"key": "choose2",
+									"value": "start",
+									"type": "text"
+								},
+								{
+									"key": "choose3",
+									"value": "bottom",
+									"type": "text"
+								},
+								{
+									"key": "choose4",
+									"value": "top",
+									"type": "text"
+								},
+								{
+									"key": "img",
+									"type": "file",
+									"src": "Screenshot 2023-08-08 201339.png"
+								},
+								{
+									"key": "IdQuestionVideo",
+									"value": "6509b9b278ea17b31d3942e0",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/updateQuestionVideo",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"updateQuestionVideo"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "user to video teacher",
+			"item": [
+				{
+					"name": "gat all Video Teacher to User",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idUser\":\"6494dc4f1b4a5a0ba40816e6\",\r\n    \"idTeacher\":\"6494287af08928226277288c\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/gatallVideoTeachertoUser",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"gatallVideoTeachertoUser"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "cash Video User",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title",
+									"value": "top top",
+									"type": "text"
+								},
+								{
+									"key": "idTeacher",
+									"value": "6494287af08928226277288c",
+									"type": "text"
+								},
+								{
+									"key": "idUser",
+									"value": "6494dc4f1b4a5a0ba40816e6",
+									"type": "text"
+								},
+								{
+									"key": "img",
+									"type": "file",
+									"src": "Screenshot 2023-08-06 000739.png"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/cashVideoUser",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"cashVideoUser"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "gat al lCash Video",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/gatallCashVideo",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"gatallCashVideo"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "confirm cash Video",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idcashVideo\":\"650ed1ef7e197e8ddeb606b4\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/confirmcashVideo",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"confirmcashVideo"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all teavhers Grades Video User",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idUser\":\"6494dc4f1b4a5a0ba40816e6\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/getallteavhersGradesVideoUser",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"getallteavhersGradesVideoUser"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all IdUser",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"Id\":\"64997c20ca48c32d4e9a1154\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/getallIdUser",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"getallIdUser"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "degree Exam Video",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"idUser\":\"6498163b09d8b8d88ee19c13\",\r\n    \"degree\":99,\r\n    \"idexam\":\"65115f9b967bd4f3a4ccf35c\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:4500/Node.js/api/v6/com/degreeExamVideo",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4500",
+							"path": [
+								"Node.js",
+								"api",
+								"v6",
+								"com",
+								"degreeExamVideo"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
